@@ -10,7 +10,8 @@ files=("Step3_load_mapped_reads.sh" \
 "Step5_1_Check_G1_cells.sh" \
 "Step5_2_Merge_G1_cells.sh" \
 "Step6_log2_median_RT_scores.sh" \
-"Step7_Binarization.sh")
+"Step7_Binarization.sh" \
+"Step7_Binarization_fix_seed.sh")
 
 for file in ${files[@]}
 do
@@ -32,7 +33,8 @@ files=("Generate_IGV_session_two_data.R" \
 "Generate_SEG_for_IGV.R" \
 "Step6_R_log2_median_RT_scores_HMM.R" \
 "Step6_R_log2_median_RT_scores.R" \
-"Step7_R_Binarization.R")
+"Step7_R_Binarization.R" \
+"Step7_R_Binarization_fix_seed.R")
 
 for file in ${files[@]}
 do
