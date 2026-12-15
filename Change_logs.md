@@ -10,6 +10,10 @@ Date: 2026/02/25
 * Add `QUERY.adapter_filtered2.hg19_female.bam`
 * Small bug fix in `fragment2bin.R`
 
+Date: 2026/12/15
+
+* Add `Step7_Binarization_fix_seed.R`
+
 ## [v1.4](https://github.com/kuzobuta/scRepliseq-Pipeline/compare/v1.3.1...v1.4)
 
 Date: 2023/05/10
