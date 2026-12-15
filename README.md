@@ -1,4 +1,4 @@
-# scRepliseq-Pipeline version 260225
+# scRepliseq-Pipeline version 261215
 
 Release notes can be found [here](https://github.com/kuzobuta/scRepliseq-Pipeline/blob/master/Change_logs.md).
 
